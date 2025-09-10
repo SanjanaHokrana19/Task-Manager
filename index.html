@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager — Sanjana</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Task Manager</h1>
+      <p class="subtitle">HTML • CSS • JavaScript — Add / Edit / Delete / Complete</p>
+    </header>
+
+    <section class="card form-card">
+      <form id="task-form">
+        <input id="task-title" type="text" placeholder="Task title" required />
+        <textarea id="task-desc" rows="2" placeholder="Description (optional)"></textarea>
+        <div class="form-actions">
+          <button type="submit" id="add-btn">Add Task</button>
+          <button type="button" id="clear-completed">Clear Completed</button>
+        </div>
+      </form>
+
+      <div class="controls">
+        <input id="search" type="text" placeholder="Search tasks..." />
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="tasks-container" class="tasks-container"></section>
+
+    <footer class="footer">
+      <small>Built by Sanjana — add to portfolio / GitHub</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
